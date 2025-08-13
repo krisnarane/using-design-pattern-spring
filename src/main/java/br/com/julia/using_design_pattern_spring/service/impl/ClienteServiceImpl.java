@@ -75,7 +75,7 @@ public class ClienteServiceImpl implements ClienteService{
         });
 
         cliente.setEndereco(endereco);
-        // inserie cliente, vinculado ao endereco (novo ou existente)
+        // inserir cliente, vinculado ao endereco (novo ou existente)
         clienteRepository.save(cliente);
     }
 }
