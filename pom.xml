@@ -43,12 +43,12 @@
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-openfeign</artifactId>
-		<!-- OpenAPI/Swagger (adicionado manualmente) -->
+		</dependency>
+		<!-- OpenAPI/Swagger (springdoc) -->
 		<dependency>
 			<groupId>org.springdoc</groupId>
 			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
 			<version>${openapi.version}</version>
-		</dependency>
 		</dependency>
 
 		<dependency>
